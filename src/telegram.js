@@ -57,7 +57,7 @@ export function setBackButton(visible, onClick) {
 export function shareDate(date) {
   if (!src || !src.initData) return false
   const text = `🎲 KURO DATE: «${date.title}»\n${date.desc}${date.place ? '\n📍 ' + date.place : ''}`
-  const url = `https://t.me/share/url?url=${encodeURIComponent('https://t.me/kuro_dm_bot')}&text=${encodeURIComponent(text)}`
+  const url = `https://t.me/share/url?url=${encodeURIComponent('https://t.me/date_kuro_bot')}&text=${encodeURIComponent(text)}`
   src.openTelegramLink(url)
   return true
 }
