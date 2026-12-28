@@ -299,12 +299,14 @@ body {
 .spin-main {
   flex: 1;
   min-width: 0;
+  width: 100%;
   display: flex;
   flex-direction: column;
 }
 
 .machine {
   position: relative;
+  width: 100%;
   min-height: 360px;
   padding: 30px 28px;
   border-radius: 24px;
@@ -357,11 +359,18 @@ body {
 }
 
 .machine__rolling {
+  width: 100%;
+  min-height: 300px;
   padding: 20px;
   text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .machine__rolling-text {
+  max-width: 100%;
+  overflow-wrap: anywhere;
   font-family: Georgia, 'Times New Roman', serif;
   font-size: clamp(24px, 3.6vw, 40px);
   line-height: 1.2;
@@ -851,6 +860,7 @@ option {
 @media (max-width: 1020px) {
   .stage {
     flex-direction: column;
+    align-items: stretch;
     padding: 18px;
   }
 
